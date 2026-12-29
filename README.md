@@ -2,7 +2,7 @@
 
 Can EEG at one scalp electrode (Pz) predict the fMRI signal, moment by moment, in people resting with their eyes closed?
 
-**[Open the live presentations](https://mfala22ss.github.io/eeg-to-fmri/)** that explain this work slide by slide, in the browser.
+**[Open the live presentations](https://mfala22ss.github.io/EEG-To-FMRI/)** that explain this work slide by slide, in the browser.
 
 > **Please cite this work.** If you use the code, figures, results or text, or if an idea here inspired your own work, cite:
 >
@@ -62,7 +62,7 @@ One scan. The top panel shows measured fMRI in the posterior cingulate (blue) an
 
 ## 4.3 What the result means
 
-Every region scored above chance, and the three controls scored higher than the target. The EEG at Pz therefore follows something shared across the brain. Alertness is one candidate, and head movement or heartbeat is another. The [cleaning study](https://github.com/mfala22ss/eeg-fmri-cleaning-and-timing) tests the second.
+Every region scored above chance, and the three controls scored higher than the target. The EEG at Pz therefore follows something shared across the brain. Alertness is one candidate, and head movement or heartbeat is another. The [cleaning study](https://github.com/mfala22ss/EEG-To-FMRI/tree/eeg-fmri-cleaning-and-timing) tests the second.
 
 ## 4.4 Limits
 
@@ -129,10 +129,10 @@ Compare your `results/efp_results.csv` and `results/transfer_results.csv` with t
 # 7. Related repositories
 
 - [eeg-fmri-replication](https://github.com/mfala22ss/eeg-fmri-replication): fit the model on NeuroBOLT.
-- [eeg-fmri-retest](https://github.com/mfala22ss/eeg-fmri-retest): test the frozen model on new people.
-- [eeg-fmri-cleaning-and-timing](https://github.com/mfala22ss/eeg-fmri-cleaning-and-timing): what survives cleaning, and when the fMRI follows.
+- [eeg-fmri-retest](https://github.com/mfala22ss/EEG-To-FMRI/tree/eeg-fmri-retest): test the frozen model on new people.
+- [eeg-fmri-cleaning-and-timing](https://github.com/mfala22ss/EEG-To-FMRI/tree/eeg-fmri-cleaning-and-timing): what survives cleaning, and when the fMRI follows.
 - [neurobolt-timing](https://github.com/mfala22ss/neurobolt-timing): the timing result in one script.
-- [eeg-to-fmri](https://github.com/mfala22ss/eeg-to-fmri): the whole project as one paper, with 110 slides explained. [Open the presentations](https://mfala22ss.github.io/eeg-to-fmri/).
+- [eeg-to-fmri](https://github.com/mfala22ss/EEG-To-FMRI): the whole project as one paper, with 110 slides explained. [Open the presentations](https://mfala22ss.github.io/EEG-To-FMRI/).
 
 # 8. Licence
 
