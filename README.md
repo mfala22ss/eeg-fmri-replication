@@ -8,7 +8,7 @@ Can EEG at one scalp electrode (Pz) predict the fMRI signal, moment by moment, i
 >
 > Alenezi, M. (2026). *EEG fingerprint of fMRI at rest: a replication on NeuroBOLT*. GitHub. https://github.com/mfala22ss/eeg-fmri-replication
 >
-> The "Cite this repository" button on GitHub gives APA and BibTeX. What the licences require is set out under [Licence](#8-licence).
+> Forms for LaTeX (BibTeX, biblatex), APA, MLA, Chicago, Harvard, IEEE, Vancouver and RIS are ready to copy at the end of [LICENSE](LICENSE). What the licences require is set out under [Licence](#8-licence).
 
 **Contents:** [1. Introduction](#1-introduction) | [2. Hypothesis](#2-hypothesis) | [3. Results in brief](#3-results-in-brief) | [4. The study in full](#4-the-study-in-full) | [5. Every file, explained](#5-every-file-explained) | [6. Replicate it](#6-replicate-it) | [7. Related repositories](#7-related-repositories) | [8. Licence](#8-licence) | [9. References](#9-references)
 
