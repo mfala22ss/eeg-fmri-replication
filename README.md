@@ -4,6 +4,12 @@ Can EEG at one scalp electrode (Pz) predict the fMRI signal, moment by moment, i
 
 **[Open the live presentations](https://mfala22ss.github.io/eeg-to-fmri/)** that explain this work slide by slide, in the browser.
 
+> **Please cite this work.** If you use the code, figures, results or text, or if an idea here inspired your own work, cite:
+>
+> Alenezi, M. (2026). *EEG fingerprint of fMRI at rest: a replication on NeuroBOLT*. GitHub. https://github.com/mfala22ss/eeg-fmri-replication
+>
+> The "Cite this repository" button on GitHub gives APA and BibTeX. What the licences require is set out under [Licence](#8-licence).
+
 **Contents:** [1. Introduction](#1-introduction) | [2. Hypothesis](#2-hypothesis) | [3. Results in brief](#3-results-in-brief) | [4. The study in full](#4-the-study-in-full) | [5. Every file, explained](#5-every-file-explained) | [6. Replicate it](#6-replicate-it) | [7. Related repositories](#7-related-repositories) | [8. Licence](#8-licence) | [9. References](#9-references)
 
 # 1. Introduction
@@ -129,6 +135,11 @@ Compare your `results/efp_results.csv` and `results/transfer_results.csv` with t
 - [eeg-to-fmri](https://github.com/mfala22ss/eeg-to-fmri): the whole project as one paper, with 110 slides explained. [Open the presentations](https://mfala22ss.github.io/eeg-to-fmri/).
 
 # 8. Licence
+
+**What you must do.** The MIT licence for the code requires you to keep the copyright notice, "Copyright (c) 2026 Meshaal Alenezi", in every copy or substantial part. CC BY 4.0 for the documents, figures and slides requires you to credit Meshaal Alenezi, link to the licence and say what you changed.
+
+**What you are asked to do.** Cite this repository in any paper, thesis, talk, post or software that uses it or builds on its ideas, methods or findings. Copyright does not cover ideas, so this part is a request based on normal academic practice, not a condition of the licence.
+
 
 Free to use with credit to Meshaal Alenezi. Code is [MIT](LICENSE); documents and figures are [CC BY 4.0](LICENSE-CC-BY-4.0.txt). To cite: Meshaal Alenezi (2026). https://github.com/mfala22ss/eeg-fmri-replication. The datasets keep their own terms and are not included.
 
