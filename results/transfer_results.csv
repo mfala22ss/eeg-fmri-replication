@@ -1,0 +1,5 @@
+test,mean_r,p,scans_with_positive_r
+"PRIMARY common fingerprint, left-out person -> Cingulate cortex posterior",0.218,0.0099,25/29
+"control common fingerprint, left-out person -> global signal clean",0.359,0.0099,29/29
+"control common fingerprint, left-out person -> Calcarine cortex posterior",0.34,0.0099,29/29
+"control common fingerprint, left-out person -> Heschl’s gyrus",0.382,0.0099,29/29

@@ -1,0 +1,7 @@
+test,mean_r,p,scans_above_own_null
+PRIMARY fingerprint -> Cingulate cortex posterior,0.288,0.0099,24/29
+control fingerprint -> global signal clean,0.442,0.0099,27/29
+control fingerprint -> Calcarine cortex posterior,0.404,0.0099,26/29
+control fingerprint -> Heschl’s gyrus,0.43,0.0099,27/29
+baseline fixed-delay 10 bands (p: fingerprint vs baseline),0.201,0.0001,
+baseline theta/alpha best electrode (p: fingerprint vs baseline),0.134,0.0001,
